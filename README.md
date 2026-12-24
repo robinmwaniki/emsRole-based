@@ -4,7 +4,11 @@ A Java and Spring Boot employee management application built around server-rende
 
 ## Overview
 
-The application is structured as a Spring Boot web application with separate web, security, persistence, and presentation concerns. It is an earlier role-based EMS project in the repository owner's development history.
+The application is structured as a Spring Boot web application with separate web, security, persistence, and presentation concerns. It is an earlier role-based EMS project in the repository owner's development history and is retained as a learning/reference snapshot. The actively maintained system is split across the [EMS backend](https://github.com/robinmwaniki/employment-management-system), [React frontend](https://github.com/robinmwaniki/ems_frontend), and [API gateway](https://github.com/robinmwaniki/ems-gateway).
+
+## Project status
+
+This repository is not the current EMS implementation. New functionality, security fixes and deployment work belong in the three linked repositories above. Do not use this historical project for production employee records without a separate security and data-protection review.
 
 ## Technology stack
 
